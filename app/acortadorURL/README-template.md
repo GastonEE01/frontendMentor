@@ -121,7 +121,6 @@ En futuros proyectos quiero seguir profundizando y perfeccionando los siguientes
 - [Documentación de Next.js - Route Handlers](https://nextjs.org) - Me ayudó a crear el endpoint interno (`/api`) para consumir la API externa de acortamiento de URLs.
 - [Documentación de React - You Might Not Need an Effect](https://react.dev) - Referencia clave para entender cómo sincronizar el estado con sistemas externos (`localStorage`) y manejar eventos correctamente en React.
 
-
 ### Colaboración con IA
 
 Durante este proyecto utilicé **Gemini** como asistente de desarrollo para desbloquear problemas puntuales y reforzar buenas prácticas:
@@ -134,5 +133,3 @@ Durante este proyecto utilicé **Gemini** como asistente de desarrollo para desb
 
 - Sitio web - [Gastón Estévez] https://portfolio-gaston-estevez.vercel.app/
 - Frontend Mentor - [@GastonEE01] https://www.frontendmentor.io/profile/GastonEE01
-
-**Nota: Elimina esta nota y añade, elimina o edita las líneas anteriores según los enlaces que desees compartir.**
