@@ -2,22 +2,19 @@
 
 This is a solution to the [Shortly URL shortening API Challenge challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/url-shortening-api-landing-page-2ce3ob-G). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
 
-## Table of contents
+## Tabla de contenidos
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Nota: Elimina esta nota y actualiza el índice en función de las secciones que conserves.**
+- [Resumen](#resumen)
+  - [El desafío](#el-desafío)
+  - [Captura de pantalla](#captura-de-pantalla)
+  - [Enlaces](#enlaces)
+- [Mi proceso](#mi-proceso)
+  - [Desarrollado con](#desarrollado-con)
+  - [Lo que he aprendido](#lo-que-he-aprendido)
+  - [Desarrollo continuo](#desarrollo-continuo)
+  - [Recursos útiles](#recursos-útiles)
+  - [Colaboración con IA](#colaboración-con-ia)
+- [Autor](#autor)
 
 ## Descripción general
 
@@ -107,8 +104,6 @@ const isCopied = copiedUrl === urls.corta;
   {isCopied ? "Copied!" : "Copy"}
 </Button>
 ```
-
-### Desarrollo continuo
 
 ### Desarrollo continuo
 
