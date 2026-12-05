@@ -1,22 +1,26 @@
-# Frontend Mentor - Reto de la API de acortamiento de URL «Shortly»
+# Frontend Mentor - Shortly URL shortening API Challenge solution
 
-![Vista previa del diseño para el desafío de programación de la API de acortamiento de URL «Shortly»](preview.jpg)
+This is a solution to the [Shortly URL shortening API Challenge challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/url-shortening-api-landing-page-2ce3ob-G). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
 
-## Bienvenido! 👋
+## Tabla de contenidos
 
-Gracias por echar un vistazo a este desafío de programación front-end.
+- [Resumen](#resumen)
+  - [El desafío](#el-desafío)
+  - [Captura de pantalla](#captura-de-pantalla)
+  - [Enlaces](#enlaces)
+- [Mi proceso](#mi-proceso)
+  - [Desarrollado con](#desarrollado-con)
+  - [Lo que he aprendido](#lo-que-he-aprendido)
+  - [Desarrollo continuo](#desarrollo-continuo)
+  - [Recursos útiles](#recursos-útiles)
+  - [Colaboración con IA](#colaboración-con-ia)
+- [Autor](#autor)
 
-Los desafíos de [Frontend Mentor](https://www.frontendmentor.io) te ayudan a mejorar tus habilidades de programación mediante la creación de proyectos realistas.
+## Descripción general
 
-**Para realizar este desafío, necesitas tener conocimientos básicos de HTML, CSS y JavaScript.**
+### El desafío
 
-## El desafío
-
-Tu objetivo consiste en desarrollar esta página de aterrizaje (*landing page*), integrarla con la [API de Clean URI](https://cleanuri.com/docs) y lograr que su aspecto sea lo más fiel posible al diseño original.
-
-Puedes utilizar las herramientas que prefieras para completar el desafío; así que, si hay algo que te gustaría practicar, ¡no dudes en ponerlo en práctica!
-
-Tus usuarios deberían poder:
+Los usuarios deberían poder:
 
 - Visualizar la disposición óptima del sitio según el tamaño de pantalla de su dispositivo
 - Acortar cualquier URL válida
@@ -25,84 +29,107 @@ Tus usuarios deberían poder:
 - Recibir un mensaje de error al enviar el formulario si:
   - El campo de entrada está vacío
 
-### ¿Necesitas apoyo con el desafío?
+### Captura de pantalla
 
-[Únete a nuestra comunidad](https://www.frontendmentor.io/community) y plantea tus dudas en el canal **#help**.
+## Desktop
 
-## Dónde encontrarlo todo
+<img width="2880" height="1648" alt="Desktop1" src="https://github.com/user-attachments/assets/2d62b7c2-064b-49a3-83c4-3982ddb76cf9" />
+<img width="2872" height="1648" alt="Desktop2" src="https://github.com/user-attachments/assets/8beb6c42-efa0-4fba-bade-ee0c34d0626f" />
+<img width="2872" height="1648" alt="Desktop3" src="https://github.com/user-attachments/assets/0faca163-235c-4213-8b01-6c4a4aa9dcc7" />
 
-Tu tarea consiste en desarrollar el proyecto siguiendo los diseños que encontrarás en la carpeta `/design`. Dispones tanto de una versión para móviles como de una versión para escritorio.
+## Mobile
 
-Los diseños se presentan en formato JPG estático. Al tratarse de archivos JPG, deberás aplicar tu propio criterio para determinar valores como el tamaño de fuente (`font-size`), el relleno (`padding`) y el margen (`margin`).
+<img width="750" height="1648" alt="Mobile1" src="https://github.com/user-attachments/assets/745ab107-0163-4117-8b8a-81de763cad6c" />
+<img width="750" height="1648" alt="Mobile2" src="https://github.com/user-attachments/assets/8ffab567-c630-4a0e-ba27-adf057094fcd" />
+<img width="750" height="1648" alt="Mobile3" src="https://github.com/user-attachments/assets/c2ad5ee1-a6e8-47b4-a6a9-52723855b336" />
+<img width="750" height="1648" alt="Mobile4" src="https://github.com/user-attachments/assets/5f5d86f2-9f09-402d-9da1-7e291f209f70" />
+<img width="750" height="1648" alt="Mobile5" src="https://github.com/user-attachments/assets/90fc7e4e-196e-4739-9d79-58bfb1977d26" />
+<img width="750" height="1648" alt="Mobile6" src="https://github.com/user-attachments/assets/c5371624-fa07-4970-8a85-b774a29e62d2" />
+<img width="750" height="1648" alt="Mobile7" src="https://github.com/user-attachments/assets/673257fe-236d-4d6d-a9d6-4426d8177977" />
 
-Si deseas obtener el archivo de diseño de Figma para examinar el diseño con mayor detalle, puedes [suscribirte como miembro PRO](https://www.frontendmentor.io/pro).
+### Enlaces
 
-Encontrarás todos los recursos necesarios en la carpeta `/images`. Dichos recursos ya están optimizados.
+- URL de la solución: https://github.com/GastonEE01/frontendMentor/tree/main/app/acortadorURL
+- URL del sitio en vivo: https://frontend-mentor-eight-chi.vercel.app/acortadorURL
 
-También hay un archivo `style-guide.md` que contiene la información que necesitarás, como la paleta de colores y las tipografías.
+## Mi proceso
 
-## Uso de asistentes de programación basados ​​en IA
+### Construido con
 
-Hemos incluido dos archivos para ayudarte si utilizas asistentes de programación basados ​​en IA (como Claude, GitHub Copilot, Cursor, etc.) mientras trabajas en este desafío:
+- Marcado HTML5 semántico
+- Propiedades personalizadas de CSS
+- Flexbox
+- CSS Grid
+- Enfoque «mobile-first» (prioridad para dispositivos móviles)
+- [React](https://reactjs.org/) - Biblioteca de JS
+- [Next.js](https://nextjs.org/) - Framework de React
+- [Material UI (MUI)](https://mui.com) - Biblioteca de componentes y estilos
 
-- `AGENTS.md`: contiene instrucciones detalladas para los asistentes de IA sobre cómo apoyarte en este desafío. El contenido está adaptado al nivel de dificultad del ejercicio, de modo que la IA te ofrecerá una orientación adecuada a tu etapa de aprendizaje: brindando más apoyo en los desafíos para principiantes y fomentando una mayor autonomía en los más avanzados.
-- `CLAUDE.md`: un archivo de referencia que dirige a las herramientas basadas en Claude hacia las instrucciones contenidas en `AGENTS.md`.
 
-**Cómo utilizarlos:** ¡No tienes que hacer nada! La mayoría de las herramientas de programación basadas en IA detectan estos archivos automáticamente. La IA los leerá y ajustará su comportamiento para convertirse en un mejor compañero de aprendizaje, guiándote hacia las soluciones en lugar de simplemente dártelas.
+### Lo que he aprendido
 
-**Nota:** Estos archivos están diseñados para ayudarte a *aprender*, no para realizar el trabajo por ti. La IA tiene instrucciones de plantear preguntas, ofrecer pistas y explicar conceptos, en lugar de proporcionar soluciones completas.
+Al desarrollar este proyecto con Next.js, TypeScript y Material UI, pude reforzar varios conceptos clave del desarrollo frontend:
 
-## Desarrollo de tu proyecto
+- **Persistencia de datos con `localStorage` y `useEffect`:** Aprendí a sincronizar el estado de React con el almacenamiento del navegador para que el historial de enlaces no se pierda al recargar la página (F5), teniendo en cuenta el renderizado del servidor en Next.js.
+- **Manejo de estado individual en listas dinámicas:** Resolví cómo cambiar el texto y el color de fondo únicamente en el botón presionado dentro de una lista (`.map()`), guardando la URL seleccionada en un estado independiente en lugar de afectar a todos los botones a la vez.
+- **Personalización y diseño responsivo con Material UI (`sx`):** Practiqué el uso de breakpoints (`xs`, `md`), selectores anidados (`&:hover` y clases internas de `TextField`) y propiedades de Flexbox (`stretch`, `textOverflow: 'ellipsis'`) para evitar desbordes de enlaces largos en pantallas móviles.
+- **Route Handlers en Next.js y API del portapapeles:** Creé un endpoint interno (`/acortadorURL/api`) para consumir la API externa sin problemas de CORS y utilicé `navigator.clipboard.writeText()` para copiar las URLs acortadas con un clic.
 
-Siéntete libre de utilizar el flujo de trabajo con el que te sientas más cómodo/a. A continuación, se presenta un proceso sugerido, pero no es obligatorio seguir estos pasos:
+Algunos fragmentos de código que destaco de este proyecto:
 
-1. Inicializa tu proyecto como un repositorio público en [GitHub](https://github.com/). Crear un repositorio facilitará compartir tu código con la comunidad en caso de que necesites ayuda. Si no sabes cómo hacerlo, [echa un vistazo a este recurso de Try Git](https://try.github.io/).
-2. Configura tu repositorio para publicar tu código en una dirección web. Esto también será útil si necesitas ayuda durante el desarrollo, ya que podrás compartir la URL de tu proyecto junto con la URL de tu repositorio. Existen varias formas de hacerlo; a continuación, ofrecemos algunas recomendaciones.
-3. Revisa los diseños para empezar a planificar cómo abordarás el proyecto. Este paso es fundamental para anticipar qué clases CSS necesitarás y crear estilos reutilizables.
-4. Antes de añadir estilos, estructura el contenido mediante HTML. Escribir primero el HTML te ayudará a centrarte en crear un contenido bien estructurado.
-5. Define los estilos base para tu proyecto, incluyendo los estilos generales, como `font-family` y `font-size`.
-6. Comienza a añadir estilos desde la parte superior de la página y avanza hacia abajo. No pases a la siguiente sección hasta que estés satisfecho/a con el trabajo realizado en la parte en la que te encuentras.
+```tsx
+// Persistencia del historial de enlaces en localStorage
+useEffect(() => {
+  const urlsGuardadas = localStorage.getItem("listaUrl");
+  if (urlsGuardadas) {
+    setListaUrl(JSON.parse(urlsGuardadas));
+  }
+}, []);
+```
 
-## Despliegue de tu proyecto
+```tsx
+// Control individual del estado de copiado y estilos dinámicos en MUI
+const isCopied = copiedUrl === urls.corta;
 
-Es importante tener en cuenta que, al publicar tu proyecto, podrías encontrarte con un error de [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) que impida que las solicitudes a la API se realicen correctamente. Para evitar esto, deberás investigar sobre el uso de servidores proxy o cómo implementar uno por tu cuenta. Como se mencionó anteriormente, existen muchas opciones para alojar tu proyecto de forma gratuita. Las plataformas que recomendamos para este desafío (ya que permiten el uso de funciones *serverless*, útiles en caso de necesitar un proxy) son:
+<Button
+  variant="contained"
+  onClick={() => handleCopyUrl(urls.corta)}
+  sx={{
+    backgroundColor: isCopied ? colors.Purple : colors.Blue,
+    "&:hover": {
+      backgroundColor: isCopied ? colors.Purple : "hsl(180, 55%, 75%)",
+    },
+  }}
+>
+  {isCopied ? "Copied!" : "Copy"}
+</Button>
+```
 
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+### Desarrollo continuo
 
-Puedes alojar tu sitio utilizando una de estas opciones o cualquier otro proveedor de confianza. [Lee más sobre nuestras plataformas de alojamiento recomendadas y de confianza](https://www.frontendmentor.io/guides/hosting-your-solution).
+En futuros proyectos quiero seguir profundizando y perfeccionando los siguientes aspectos:
 
-## Crea un `README.md` personalizado
+- **Integración de Material UI con Next.js (App Router):** Seguir practicando la configuración de librerías de estilos en entornos con renderizado del lado del servidor (SSR) para manejar correctamente la hidratación y evitar conflictos entre el servidor y el cliente.
 
-Te recomendamos encarecidamente que sustituyas este `README.md` por uno personalizado. Hemos incluido una plantilla en el archivo [`README-template.md`](./README-template.md) dentro de este código inicial.
+- **Manejo de estados y hooks en React:** Ganar más fluidez en la gestión de estados complejos (como la actualización de listas dinámicas y estados individuales por elemento) y adaptarme a las buenas prácticas y reglas modernas de React 19 respecto al uso de `useEffect`.
 
-La plantilla sirve de guía sobre qué incluir. Un `README` personalizado te ayudará a explicar tu proyecto y a reflexionar sobre lo que has aprendido. Siéntete libre de modificar nuestra plantilla tanto como quieras.
+- **Arquitectura y diseño responsivo:** Continuar mejorando la estructura de componentes reutilizables y el uso avanzado de Flexbox y breakpoints en MUI para lograr interfaces más limpias y adaptables a cualquier pantalla desde el primer momento.
 
-Una vez que hayas añadido tu información a la plantilla, elimina este archivo y cambia el nombre de `README-template.md` a `README.md`. De este modo, aparecerá como el archivo `README` de tu repositorio.
+### Recursos útiles
 
-## Envío de tu solución
+- [Documentación de Material UI - The `sx` prop](https://mui.com) - Me sirvió para entender cómo aplicar selectores anidados, estados `&:hover` y diseño responsivo con breakpoints directamente en los componentes.
+- [Documentación de Next.js - Route Handlers](https://nextjs.org) - Me ayudó a crear el endpoint interno (`/api`) para consumir la API externa de acortamiento de URLs.
+- [Documentación de React - You Might Not Need an Effect](https://react.dev) - Referencia clave para entender cómo sincronizar el estado con sistemas externos (`localStorage`) y manejar eventos correctamente en React.
 
-Envía tu solución a través de la plataforma para que el resto de la comunidad pueda verla. Consulta nuestra ["Guía completa para enviar soluciones"](https://www.frontendmentor.io/guides/how-to-submit-solutions) para obtener consejos sobre cómo hacerlo.
+### Colaboración con IA
 
-Recuerda que, si buscas recibir comentarios sobre tu solución, no olvides plantear preguntas al realizar el envío. Cuanto más específicas y detalladas sean tus preguntas, mayores serán las probabilidades de obtener aportaciones valiosas por parte de la comunidad.
+Durante este proyecto utilicé **Gemini** como asistente de desarrollo para desbloquear problemas puntuales y reforzar buenas prácticas:
 
-## Cómo compartir tu solución
+- **Depuración y resolución de errores:** Me ayudó a identificar y solucionar errores de sintaxis en JSX, problemas de rutas (`404`) al organizar los *Route Handlers* en Next.js y advertencias de hidratación con Material UI.
+- **Lógica de React y persistencia:** Lo empleé para repasar el manejo de estados individuales dentro de listas dinámicas (`.map()`), la integración con la API del portapapeles (`navigator.clipboard`) y la sincronización con `localStorage` mediante `useEffect`.
+- **Maquetación responsiva:** Me sirvió como guía para ajustar propiedades de Flexbox (`stretch`, `textOverflow`) en Material UI y adaptar las tarjetas de resultados de escritorio a dispositivos móviles.
 
-Existen varios lugares donde puedes compartir tu solución:
+## Autor
 
-1. Comparte la página de tu solución en el canal **#finished-projects** de la [comunidad](https://www.frontendmentor.io/community).
-2. Compártela en [X (anteriormente Twitter)](https://x.com/frontendmentor) mencionando a **@frontendmentor** e incluyendo en tu publicación tanto el enlace al repositorio como el enlace al proyecto en funcionamiento. Nos encantaría ver lo que has creado y ayudarte a difundirlo.
-3. Comparte tu solución en [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Escribe un artículo en un blog sobre tu experiencia al desarrollar el proyecto. Hablar sobre tu flujo de trabajo, las decisiones técnicas que tomaste y explicar tu código es una forma excelente de reforzar lo que has aprendido. Algunas plataformas ideales para publicar tus artículos son [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/) y [CodeNewbie](https://community.codenewbie.org/).
-
-Ofrecemos plantillas para ayudarte a compartir tu solución una vez que la hayas enviado a la plataforma. Te animamos a editarlas e incluir preguntas específicas cuando busques recibir comentarios.
-
-Cuanto más concretas sean tus preguntas, más probable será que otro miembro de la comunidad te ofrezca su opinión.
-
-## ¿Tienes comentarios para nosotros?
-
-¡Nos encanta recibir comentarios! Siempre buscamos mejorar nuestros desafíos y nuestra plataforma. Si hay algo que quieras comentarnos, por favor, envía un correo electrónico a hi[at]frontendmentor[dot]io.
-
-Este desafío es totalmente gratuito. Compártelo con cualquier persona a quien le pueda resultar útil para practicar.
-
-**¡Diviértete programando!** 🚀
+- Sitio web - [Gastón Estévez] https://portfolio-gaston-estevez.vercel.app/
+- Frontend Mentor - [@GastonEE01] https://www.frontendmentor.io/profile/GastonEE01
