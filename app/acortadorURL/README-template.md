@@ -47,7 +47,7 @@ Los usuarios deberían poder:
 <img width="750" height="1648" alt="Mobile6" src="https://github.com/user-attachments/assets/c5371624-fa07-4970-8a85-b774a29e62d2" />
 <img width="750" height="1648" alt="Mobile7" src="https://github.com/user-attachments/assets/673257fe-236d-4d6d-a9d6-4426d8177977" />
 
-### Links
+### Enlaces
 
 - URL de la solución: https://github.com/GastonEE01/frontendMentor/tree/main/app/acortadorURL
 - URL del sitio en vivo: https://frontend-mentor-eight-chi.vercel.app/acortadorURL
