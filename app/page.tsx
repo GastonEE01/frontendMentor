@@ -9,6 +9,7 @@ export default function Home() {
       <Link href="/challenges/clipboard-landing-page-master/index.html">Pagina de portapapeles</Link>
       <Link href="/velocidadEscritura">velocidad</Link>
       <Link href="/appTiempo">Aplicacion de Tiempo</Link>
+      <Link href="/acortadorURL">Acortamiendo de URL</Link>
 
     </div>
   );
