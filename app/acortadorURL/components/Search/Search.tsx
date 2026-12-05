@@ -46,11 +46,8 @@ const Search = () => {
   };
 
   const handleCopyUrl = async (shortUrl: string) => {
-    // 1. Copia al portapapeles del usuario
     await navigator.clipboard.writeText(shortUrl);
-    // 2. Guarda cual fue la URL copiada
     setCopiedUrl(shortUrl);
-    // 3. (Opcional) Vuelve a "Copy" después de 2 segundos
     setTimeout(() => {
       setCopiedUrl(null);
     }, 2000);
@@ -71,7 +68,6 @@ const Search = () => {
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
-          // Layout responsivo
           display: "flex",
           flexDirection: { xs: "column", md: "row" },
           alignItems: { xs: "stretch", md: "flex-start" }, // flex-start evita que el botón baje si aparece el helperText
@@ -81,8 +77,6 @@ const Search = () => {
       >
         <TextField
           placeholder="Shorten a link here..."
-          // Muestra el error solo cuando corresponda (ej: error={hasError})
-          // helperText="Please add a lin
           type="text"
           fullWidth
           value={url}
@@ -93,7 +87,6 @@ const Search = () => {
           error={urlEmpty}
           helperText={urlEmpty && "Please add a link"}
           sx={{
-            // Estilizamos la caja blanca del input directamente
             "& .MuiOutlinedInput-root": {
               backgroundColor: colors.White,
               borderRadius: "10px",
@@ -101,9 +94,8 @@ const Search = () => {
               color: colors.Gray_950,
               height: { xs: "3rem", md: "3.8rem" },
               "& fieldset": {
-                border: "none", // Quita el borde gris por defecto de MUI
+                border: "none", 
               },
-              // Si luego agregas error={true}, esto pone el borde rojo del reto:
               "&.Mui-error fieldset": {
                 border: `3px solid ${colors.Red}`,
               },
@@ -112,7 +104,6 @@ const Search = () => {
               color: colors.Gray_500,
               opacity: 1,
             },
-            // Estilo del mensaje de error abajo ("Please add a link")
             "& .MuiFormHelperText-root": {
               fontFamily: Poppins.style.fontFamily,
               fontStyle: "italic",
@@ -124,8 +115,8 @@ const Search = () => {
         <Button
           sx={{
             width: { xs: "100%", md: "12rem" },
-            height: { xs: "3rem", md: "3.8rem" }, // Misma altura exacta que el TextField
-            flexShrink: 0, // Evita que el botón se encoja en pantallas medianas
+            height: { xs: "3rem", md: "3.8rem" }, 
+            flexShrink: 0, 
             borderRadius: "10px",
             fontFamily: Poppins.style.fontFamily,
             fontWeight: 700,
@@ -134,7 +125,6 @@ const Search = () => {
             backgroundColor: colors.Blue,
             textTransform: "none",
             "&:hover": {
-              // "hsl(180, 55%, 75%)",
               backgroundColor: "hsl(180, 55%, 75%)",
             },
           }}
