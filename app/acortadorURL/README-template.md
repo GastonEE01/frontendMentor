@@ -34,11 +34,21 @@ Los usuarios deberían poder:
 
 ### Captura de pantalla
 
-![](./screenshot.jpg)
 ## Desktop
 
+<img width="2880" height="1648" alt="Desktop1" src="https://github.com/user-attachments/assets/2d62b7c2-064b-49a3-83c4-3982ddb76cf9" />
+<img width="2872" height="1648" alt="Desktop2" src="https://github.com/user-attachments/assets/8beb6c42-efa0-4fba-bade-ee0c34d0626f" />
+<img width="2872" height="1648" alt="Desktop3" src="https://github.com/user-attachments/assets/0faca163-235c-4213-8b01-6c4a4aa9dcc7" />
 
+## Mobile
 
+<img width="750" height="1648" alt="Mobile1" src="https://github.com/user-attachments/assets/745ab107-0163-4117-8b8a-81de763cad6c" />
+<img width="750" height="1648" alt="Mobile2" src="https://github.com/user-attachments/assets/8ffab567-c630-4a0e-ba27-adf057094fcd" />
+<img width="750" height="1648" alt="Mobile3" src="https://github.com/user-attachments/assets/c2ad5ee1-a6e8-47b4-a6a9-52723855b336" />
+<img width="750" height="1648" alt="Mobile4" src="https://github.com/user-attachments/assets/5f5d86f2-9f09-402d-9da1-7e291f209f70" />
+<img width="750" height="1648" alt="Mobile5" src="https://github.com/user-attachments/assets/90fc7e4e-196e-4739-9d79-58bfb1977d26" />
+<img width="750" height="1648" alt="Mobile6" src="https://github.com/user-attachments/assets/c5371624-fa07-4970-8a85-b774a29e62d2" />
+<img width="750" height="1648" alt="Mobile7" src="https://github.com/user-attachments/assets/673257fe-236d-4d6d-a9d6-4426d8177977" />
 
 ### Links
 
