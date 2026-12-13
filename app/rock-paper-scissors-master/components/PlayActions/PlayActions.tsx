@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { colors } from "../../colors";
-import { barlow } from "../../typography";
 import { Box, Typography, Button } from "@mui/material";
 
 import Image from "next/image";
@@ -240,9 +239,12 @@ const PlayActions: React.FC<PlayActionsI> = ({
                 position: "static", // Sobrescribe el "absolute" si lo traías de Play
                 border: `18px solid ${iaToken.border}`,
                 boxShadow:
-                  result === "YOU LOSE"
-                    ? `0px 7px 0px ${iaToken.shadow}, inset 0px 7px 0px #d3d6e4, ${winnerRings}`
-                    : `0px 7px 0px ${iaToken.shadow}, inset 0px 7px 0px #d3d6e4`,
+                result === "YOU WIN"
+                  ? {
+                      xs: `0px 7px 0px ${userToken.shadow}, inset 0px 7px 0px #d3d6e4, ${winnerRingsMobile}`,
+                      md: `0px 7px 0px ${userToken.shadow}, inset 0px 7px 0px #d3d6e4, ${winnerRingsDesktop}`,
+                    }
+                  : `0px 7px 0px ${userToken.shadow}, inset 0px 7px 0px #d3d6e4`,
               }}
             >
               <Image

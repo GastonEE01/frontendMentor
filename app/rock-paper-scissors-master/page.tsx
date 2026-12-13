@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { barlow } from "./typography";
-import { Box, Typography } from "@mui/material";
+import { Box } from "@mui/material";
 import { colors } from "./colors";
 
 import Modal from "./components/Modal/Modal";
