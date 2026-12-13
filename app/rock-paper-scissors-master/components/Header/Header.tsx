@@ -26,7 +26,7 @@ const Header = ({ score }: Header) => {
           alignItems: "center",
         }}
       >
-        <Box sx={{ display: "flex", flexDirection: "column" }}>
+        <Box sx={{ display: "flex", flexDirection: "column", color: colors.White }}>
           <Typography
             sx={{
               lineHeight: {md: "0.75", xs: "0.9"},
