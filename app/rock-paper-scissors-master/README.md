@@ -1,4 +1,4 @@
-# Frontend Mentor - Rock, Paper, Scissors solution
+<img width="2880" height="1648" alt="desktop5" src="https://github.com/user-attachments/assets/5d082791-c49a-4851-9cc3-651409ae9019" /># Frontend Mentor - Rock, Paper, Scissors solution
 
 Esta es una solución al desafio [Rock, Paper, Scissors challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/rock-paper-scissors-game-pTgwgvgH).
 
@@ -32,19 +32,19 @@ Los usuarios deberían poder:
 
 ## Desktop
 
-<img width="2880" height="1648" alt="desktop1" src="https://github.com/user-attachments/assets/677a211c-9c70-4fc2-bd9d-45033ec6940d" />
-<img width="2880" height="1648" alt="desktop2" src="https://github.com/user-attachments/assets/6f3951b1-4448-4a25-91d0-059597e89ac4" />
-<img width="2880" height="1648" alt="desktop3" src="https://github.com/user-attachments/assets/228ee965-4c34-4fc7-a39e-b903d5b4b012" />
-<img width="2880" height="1648" alt="desktop4" src="https://github.com/user-attachments/assets/d07d2bab-17c0-4098-b02c-dc244f2b16dd" />
-<img width="2880" height="1648" alt="desktop5" src="https://github.com/user-attachments/assets/7ad96013-4e48-4dda-930f-5fab11386cc0" />
+<img width="2880" height="1648" alt="desktop1" src="https://github.com/user-attachments/assets/44960188-c343-4f5c-b107-4d0daf894372" />
+<img width="2880" height="1648" alt="desktop2" src="https://github.com/user-attachments/assets/281140b6-401c-475b-b405-db2aef4f6cf7" />
+<img width="2880" height="1648" alt="desktop3" src="https://github.com/user-attachments/assets/27409333-fa7f-423f-bdb7-7cdfe39df75c" />
+<img width="2880" height="1648" alt="desktop4" src="https://github.com/user-attachments/assets/b010caab-0191-4b62-9486-3c4d1e8bff38" />
+<img width="2880" height="1648" alt="desktop5" src="https://github.com/user-attachments/assets/cf59ed7f-c078-411f-b30d-c889808fa974" />
 
 ## Mobile
 
-<img width="750" height="1648" alt="mobile1" src="https://github.com/user-attachments/assets/e7d16f12-c801-4f7e-8a78-b888808cb6ac" />
-<img width="750" height="1648" alt="mobile2" src="https://github.com/user-attachments/assets/7c4a12ee-5cdc-4c08-b82c-a88fee781505" />
-<img width="750" height="1648" alt="mobile3" src="https://github.com/user-attachments/assets/00423372-96e5-4864-a41e-5447cf41ca3d" />
-<img width="750" height="1648" alt="mobile4" src="https://github.com/user-attachments/assets/bf93eb43-185a-4cab-bd3b-02e6fd96ed05" />
-<img width="750" height="1648" alt="mobile5" src="https://github.com/user-attachments/assets/6a81c552-ec2d-4461-b4f1-7f6c9ae788ed" />
+<img width="750" height="1648" alt="mobile1" src="https://github.com/user-attachments/assets/5bc73108-e333-4761-aec7-1a854d69286a" />
+<img width="750" height="1648" alt="mobile2" src="https://github.com/user-attachments/assets/d0413889-ca6a-4afe-aaaa-158462e46a13" />
+<img width="750" height="1648" alt="mobile3" src="https://github.com/user-attachments/assets/a76ef042-5bf6-489f-bd27-3fd8f01b5a31" />
+<img width="750" height="1648" alt="mobile4" src="https://github.com/user-attachments/assets/6fb0a0ba-2144-4bd4-9c0f-7ded19fb8a05" />
+<img width="750" height="1648" alt="mobile5" src="https://github.com/user-attachments/assets/6f460e2c-7c8e-4abe-a03d-294309329991" />
 
 ### Links
 
