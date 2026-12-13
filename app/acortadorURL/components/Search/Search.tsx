@@ -41,13 +41,16 @@ const Search = () => {
     const nuevaLista = [...listaUrl, { original: url, corta: data.shortUrl}];
     setListaUrl(nuevaLista);
 
-    localStorage.setItem("listaUrl", JSON.stringify(nuevaLista));
+    localStorage.setItem("listaUrl", JSON.stringify(nuevaLista))
     setUrl("");
   };
 
   const handleCopyUrl = async (shortUrl: string) => {
+    // 1. Copia al portapapeles del usuario
     await navigator.clipboard.writeText(shortUrl);
+    // 2. Guarda cual fue la URL copiada
     setCopiedUrl(shortUrl);
+    // 3. (Opcional) Vuelve a "Copy" después de 2 segundos
     setTimeout(() => {
       setCopiedUrl(null);
     }, 2000);
@@ -72,7 +75,7 @@ const Search = () => {
           flexDirection: { xs: "column", md: "row" },
           alignItems: { xs: "stretch", md: "flex-start" }, // flex-start evita que el botón baje si aparece el helperText
           gap: { xs: "1rem", md: "1.5rem" },
-          p: { xs: "1.5rem", md: "3rem 4rem" }, // Espaciado interno del contenedor morado
+          p: { xs: "1.5rem", md: "3rem 4rem" }, 
         }}
       >
         <TextField
@@ -94,8 +97,9 @@ const Search = () => {
               color: colors.Gray_950,
               height: { xs: "3rem", md: "3.8rem" },
               "& fieldset": {
-                border: "none", 
+                border: "none", // Quita el borde gris por defecto de MUI
               },
+              // Si luego agregas error={true}, esto pone el borde rojo del reto:
               "&.Mui-error fieldset": {
                 border: `3px solid ${colors.Red}`,
               },
@@ -115,8 +119,8 @@ const Search = () => {
         <Button
           sx={{
             width: { xs: "100%", md: "12rem" },
-            height: { xs: "3rem", md: "3.8rem" }, 
-            flexShrink: 0, 
+            height: { xs: "3rem", md: "3.8rem" }, // Misma altura exacta que el TextField
+            flexShrink: 0, // Evita que el botón se encoja en pantallas medianas
             borderRadius: "10px",
             fontFamily: Poppins.style.fontFamily,
             fontWeight: 700,
@@ -125,6 +129,7 @@ const Search = () => {
             backgroundColor: colors.Blue,
             textTransform: "none",
             "&:hover": {
+              // "hsl(180, 55%, 75%)",
               backgroundColor: "hsl(180, 55%, 75%)",
             },
           }}
@@ -163,6 +168,7 @@ const Search = () => {
                 whiteSpace: "nowrap",
                 overflow: "hidden",
                 textOverflow: "ellipsis",
+              
               }}
             >
               {urls.original}

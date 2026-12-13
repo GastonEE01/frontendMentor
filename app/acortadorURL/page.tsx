@@ -22,7 +22,6 @@ const page = () => {
         }}
       >
         <Headers />
-
         <Body />
       </Box>
 

@@ -10,7 +10,7 @@ export default function Home() {
       <Link href="/velocidadEscritura">velocidad</Link>
       <Link href="/appTiempo">Aplicacion de Tiempo</Link>
       <Link href="/acortadorURL">Acortamiendo de URL</Link>
-
+      <Link href="/rock-paper-scissors-master">Piedra papel o tijera</Link>
     </div>
   );
 }

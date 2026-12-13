@@ -16,9 +16,11 @@ const navItems = [
 ];
 
 function HeaderLinks({
+  // js
   mobile = false,
   onNavigate,
 }: {
+  // type 
   mobile?: boolean;
   onNavigate?: () => void;
 }) {
