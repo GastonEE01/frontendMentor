@@ -4,122 +4,99 @@ Esta es una solución al desafio [Rock, Paper, Scissors challenge on Frontend Me
 
 ## Indice 
 
-- [Descripción general](#Descripción-general)
-  - [The challenge](#El desafio)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#mi-proceso)
-  - [Built with](#creado con)
-  - [What I learned](#lo que aprendi)
-  - [Continued development](#desarrollo-continuo)
-  - [Useful resources](#recursos-utiles)
-  - [AI Collaboration](#ai-colaboracion)
-- [Author](#author)
-- [Acknowledgments](#Expresiones de gratitud
+- [Resumen](#resumen)
+  - [El desafío](#el-desafio)
+  - [Captura de pantalla](#captura-de-pantalla)
+  - [Enlaces](#enlaces)
+- [Mi proceso](#mi-proceso)
+  - [Desarrollado con](#desarrollado-con)
+  - [Lo que he aprendido](#lo-que-he-aprendido)
+  - [Desarrollo continuo](#desarrollo-continuo)
+  - [Recursos útiles](#recursos-útiles)
+  - [Colaboración con IA](#colaboración-con-ia)
+- [Autor](#autor)
 )
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+## Descripción general
 
-## Descripción-general
+### El desafío
 
-### El desafio
+Los usuarios deberían poder:
 
-Users should be able to:
+- Visualizar la disposición óptima del juego según el tamaño de pantalla de su dispositivo
+- Jugar a «Piedra, papel o tijera» contra la computadora
+- Mantener el marcador tras recargar el navegador _(opcional)_
+- **Adicional**: Jugar a «Piedra, papel, tijera, lagarto, Spock» contra la computadora _(opcional)_
 
-- View the optimal layout for the game depending on their device's screen size
-- Play Rock, Paper, Scissors against the computer
-- Maintain the state of the score after refreshing the browser _(optional)_
-- **Bonus**: Play Rock, Paper, Scissors, Lizard, Spock against the computer _(optional)_
+### Captura de pantalla
 
-### Screenshot
+## Desktop
 
-![](./screenshot.jpg)
+<img width="2880" height="1648" alt="desktop1" src="https://github.com/user-attachments/assets/677a211c-9c70-4fc2-bd9d-45033ec6940d" />
+<img width="2880" height="1648" alt="desktop2" src="https://github.com/user-attachments/assets/6f3951b1-4448-4a25-91d0-059597e89ac4" />
+<img width="2880" height="1648" alt="desktop3" src="https://github.com/user-attachments/assets/228ee965-4c34-4fc7-a39e-b903d5b4b012" />
+<img width="2880" height="1648" alt="desktop4" src="https://github.com/user-attachments/assets/d07d2bab-17c0-4098-b02c-dc244f2b16dd" />
+<img width="2880" height="1648" alt="desktop5" src="https://github.com/user-attachments/assets/7ad96013-4e48-4dda-930f-5fab11386cc0" />
 
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
+## Mobile
 
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+<img width="750" height="1648" alt="mobile1" src="https://github.com/user-attachments/assets/e7d16f12-c801-4f7e-8a78-b888808cb6ac" />
+<img width="750" height="1648" alt="mobile2" src="https://github.com/user-attachments/assets/7c4a12ee-5cdc-4c08-b82c-a88fee781505" />
+<img width="750" height="1648" alt="mobile3" src="https://github.com/user-attachments/assets/00423372-96e5-4864-a41e-5447cf41ca3d" />
+<img width="750" height="1648" alt="mobile4" src="https://github.com/user-attachments/assets/bf93eb43-185a-4cab-bd3b-02e6fd96ed05" />
+<img width="750" height="1648" alt="mobile5" src="https://github.com/user-attachments/assets/6a81c552-ec2d-4461-b4f1-7f6c9ae788ed" />
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- URL de la solución: https://github.com/GastonEE01/frontendMentor/tree/main/app/rock-paper-scissors-master
+- URL del sitio en vivo: https://frontend-mentor-eight-chi.vercel.app/rock-paper-scissors-master
 
 ## Mi-proceso
 
-### creado con
+### Construido con
 
-- Semantic HTML5 markup
-- CSS custom properties
+- Marcado HTML5 semántico
+- Propiedades personalizadas de CSS
 - Flexbox
 - CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+- Enfoque «mobile-first» (prioridad para dispositivos móviles)
+- [React](https://reactjs.org/) - Biblioteca de JS
+- [Next.js](https://nextjs.org/) - Framework de React
+- [Material UI (MUI)](https://mui.com) - Biblioteca de componentes y estilos
 
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+### Lo que he aprendido
 
-### Lo que aprendi
+Al desarrollar este proyecto con Next.js, React, TypeScript y Material UI, pude reforzar varios conceptos clave del desarrollo frontend:
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
-
-To see how you can add code snippets, see below:
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+- **Posicionamiento (relative, absolute, fixed) y Flexbox:** Combiné un contenedor relative con fichas absolute para ubicar Piedra, Papel y Tijera en los vértices del triángulo, y separé el botón RULES (centrado en mobile con translateX(-50%)) del modal en un fragmento (<>...</>) para evitar que transform afecte el position: fixed del fondo.
+- **Diseño responsivo y reordenamiento visual con Material UI (sx):** Adapté la pantalla de resultados entre mobile y escritorio usando flexWrap, flexDirection: { xs: "column-reverse", md: "column" } y la propiedad order de Flexbox, sin duplicar componentes.
+- **Relieve 3D, ondas del ganador y fondos en CSS:** Apliqué múltiples sombras sólidas en boxShadow (incluyendo inset) para dar profundidad a cada ficha y mostrar los aros concéntricos únicamente detrás del ganador, junto con radial-gradient en background y ajustes de lineHeight y letterSpacing con Barlow Semi Condensed.
+- **Estado compartido, TypeScript y persistencia con localStorage:** Levanté userPick y score a page.tsx, tipé callbacks y uniones ("rock" | "paper" | "scissors"), usé un diccionario (tokenConfig) para reutilizar íconos y colores, y sincronicé el puntaje en localStorage desde el cliente con useEffect (además de sumar transiciones con Framer Motion).
 
 ### Desarrollo continuo
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+En los próximos proyectos quiero seguir reforzando:
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+- **Maquetación con display y position: Practicar en un proyecto aparte cómo combinar Flexbox, position: relative, absolute, fixed y sticky (por ejemplo, barras laterales, modales centrados y botones flotantes para volver arriba con useRef) hasta dominarlos sin prueba y error.
+- **Lógica en React y TypeScript: Ganar más soltura al modelar estados, funciones auxiliares y tipos en TypeScript sin depender de condicionales repetitivos, además de sumar más adelante la variante bonus del juego (Lizard, Spock).
+- **Animaciones y sincronización de estado: Seguir puliendo transiciones con Framer Motion y profundizar en las recomendaciones de React para efectos y almacenamiento externo (useEffect y useSyncExternalStore).
 
 ### Recursos-utiles
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- **Lenguaje CSS (ManzDev) - Guía en español que consulté para repasar display, position (relative, absolute, fixed, sticky), unidades relativas y diseño responsivo.
+- **Documentación oficial de Next.js - Referencia para organizar rutas, layouts, metadatos y carga de tipografías con next/font.
+- **Documentación oficial de React - You Might Not Need an Effect - Útil para entender por qué evitar actualizaciones síncronas dentro de useEffect y cómo interactuar con APIs del navegador como localStorage.
+- **Documentación oficial de TypeScript - Consulta para tipar uniones literales, props de componentes y callbacks de useState.
 
 ### AI Colaboracion
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+Durante este desafío utilicé Gemini como apoyo de estudio y depuración mientras escribía los componentes:
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+- **Para qué lo usé: Aclarar dudas de CSS (lineHeight, letterSpacing, radial-gradient, múltiples sombras en boxShadow y conflictos entre transform y position: fixed), ordenar la lógica del turno de la casa con un diccionario (tokenConfig) y detectar errores de tipado en props y de acceso a localStorage en Next.js.
+- **Qué funcionó bien: Ir probando cada cambio sobre mi propio código y entender la causa exacta de los bugs visuales (como el desfase en mobile o la sombra cruzada entre userToken e iaToken).
+- **Qué mejorar: Intentar resolver primero la estructura de estado y el posicionamiento por mi cuenta en ejercicios cortos antes de consultar soluciones.
 
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+## Autor
 
-## Author
-
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Expresiones de gratitud
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- Sitio web - [Gastón Estévez] https://portfolio-gaston-estevez.vercel.app/
+- Frontend Mentor - [@GastonEE01] https://www.frontendmentor.io/profile/GastonEE01
