@@ -4,11 +4,11 @@ Esta es una solución al desafio [Rock, Paper, Scissors challenge on Frontend Me
 
 ## Indice 
 
-- [Descripción general](#Descripción general)
+- [Descripción general](#Descripción-general)
   - [The challenge](#El desafio)
   - [Screenshot](#screenshot)
   - [Links](#links)
-- [My process](#mi proceso)
+- [My process](#mi-proceso)
   - [Built with](#creado con)
   - [What I learned](#lo que aprendi)
   - [Continued development](#desarrollo-continuo)
@@ -20,7 +20,7 @@ Esta es una solución al desafio [Rock, Paper, Scissors challenge on Frontend Me
 
 **Note: Delete this note and update the table of contents based on what sections you keep.**
 
-## Descripción general
+## Descripción-general
 
 ### El desafio
 
@@ -48,7 +48,7 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Solution URL: [Add solution URL here](https://your-solution-url.com)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
-## Mi proceso
+## Mi-proceso
 
 ### creado con
 
